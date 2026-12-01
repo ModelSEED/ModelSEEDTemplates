@@ -1,0 +1,269 @@
+{
+ "medium": "wolfe_h2co2_medium.json",
+ "template": "ArchaeaTemplateV6.json",
+ "models": {
+  "Methanobacterium.1": {
+   "main": {
+    "gapfill_seconds": 122.6,
+    "n_gapfilled": 117,
+    "gapfilled_eight": [
+     "rxn00503_c0",
+     "rxn00929_c0"
+    ],
+    "growth": 1.983409,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 73.214286,
+    "eight_reactions": {
+     "rxn00503": {
+      "flux": -10.0,
+      "against_branch_direction": true,
+      "genes": ""
+     },
+     "rxn00929": {
+      "flux": -10.0,
+      "against_branch_direction": false,
+      "genes": ""
+     }
+    },
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 113.5,
+    "n_gapfilled": 115,
+    "gapfilled_eight": [],
+    "growth": 1.978819,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 67.5,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  },
+  "Methanobacterium.2": {
+   "main": {
+    "gapfill_seconds": 114.5,
+    "n_gapfilled": 113,
+    "gapfilled_eight": [
+     "rxn00503_c0",
+     "rxn00929_c0"
+    ],
+    "growth": 2.427774,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 208.571429,
+    "eight_reactions": {},
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 117.3,
+    "n_gapfilled": 111,
+    "gapfilled_eight": [],
+    "growth": 2.421296,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 208.571429,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  },
+  "Methanobacterium.3": {
+   "main": {
+    "gapfill_seconds": 117.0,
+    "n_gapfilled": 128,
+    "gapfilled_eight": [
+     "rxn00503_c0",
+     "rxn00929_c0"
+    ],
+    "growth": 3.276236,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 295.833333,
+    "eight_reactions": {},
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 120.5,
+    "n_gapfilled": 126,
+    "gapfilled_eight": [],
+    "growth": 3.276236,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 295.833333,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  },
+  "Methanobacterium.4": {
+   "main": {
+    "gapfill_seconds": 118.8,
+    "n_gapfilled": 137,
+    "gapfilled_eight": [
+     "rxn00251_c0"
+    ],
+    "growth": 0.944544,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 75.0,
+    "eight_reactions": {},
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 120.0,
+    "n_gapfilled": 139,
+    "gapfilled_eight": [],
+    "growth": 0.939751,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 75.0,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  },
+  "Methanobacterium.6": {
+   "main": {
+    "gapfill_seconds": 116.5,
+    "n_gapfilled": 119,
+    "gapfilled_eight": [],
+    "growth": 1.240267,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 105.714286,
+    "eight_reactions": {},
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 112.4,
+    "n_gapfilled": 119,
+    "gapfilled_eight": [],
+    "growth": 1.218279,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 105.714286,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  },
+  "Methanobacterium.16": {
+   "main": {
+    "gapfill_seconds": 132.3,
+    "n_gapfilled": 122,
+    "gapfilled_eight": [
+     "rxn00503_c0",
+     "rxn00931_c0"
+    ],
+    "growth": 2.508505,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 200.625,
+    "eight_reactions": {},
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 142.6,
+    "n_gapfilled": 120,
+    "gapfilled_eight": [],
+    "growth": 2.501876,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 200.625,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  },
+  "Methanobacteriaceae.1": {
+   "main": {
+    "gapfill_seconds": 131.8,
+    "n_gapfilled": 149,
+    "gapfilled_eight": [
+     "rxn00251_c0",
+     "rxn00284_c0",
+     "rxn00453_c0"
+    ],
+    "growth": 2.773821,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 242.5,
+    "eight_reactions": {
+     "rxn00453": {
+      "flux": -64.85,
+      "against_branch_direction": true,
+      "genes": ""
+     },
+     "rxn00284": {
+      "flux": 100.0,
+      "against_branch_direction": true,
+      "genes": ""
+     }
+    },
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 128.8,
+    "n_gapfilled": 150,
+    "gapfilled_eight": [],
+    "growth": 2.763469,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 235.833333,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  },
+  "Methanothermobacter.1": {
+   "main": {
+    "gapfill_seconds": 138.1,
+    "n_gapfilled": 32,
+    "gapfilled_eight": [],
+    "growth": 2.801676,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 517.564103,
+    "eight_reactions": {
+     "rxn00251": {
+      "flux": 66.6667,
+      "against_branch_direction": true,
+      "genes": "88399278e67a6f27c1c493c39b174391_270 or 88399278e67a6f27c1c493c39b174391_4211"
+     },
+     "rxn00931": {
+      "flux": 126.1984,
+      "against_branch_direction": true,
+      "genes": "88399278e67a6f27c1c493c39b174391_6342 or 88399278e67a6f27c1c493c39b174391_7986"
+     },
+     "rxn00504": {
+      "flux": 10.0,
+      "against_branch_direction": false,
+      "genes": "88399278e67a6f27c1c493c39b174391_8513"
+     }
+    },
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 136.4,
+    "n_gapfilled": 32,
+    "gapfilled_eight": [],
+    "growth": 2.795847,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 517.564103,
+    "eight_reactions": {
+     "rxn00504": {
+      "flux": 10.0,
+      "against_branch_direction": false,
+      "genes": "88399278e67a6f27c1c493c39b174391_8513"
+     }
+    },
+    "status": "ok"
+   }
+  },
+  "Methanoculleus.1": {
+   "main": {
+    "gapfill_seconds": 125.7,
+    "n_gapfilled": 116,
+    "gapfilled_eight": [
+     "rxn00503_c0"
+    ],
+    "growth": 0.327626,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 0.0,
+    "eight_reactions": {},
+    "status": "ok"
+   },
+   "patched": {
+    "gapfill_seconds": 134.8,
+    "n_gapfilled": 116,
+    "gapfilled_eight": [],
+    "growth": 0.327626,
+    "sealed_atp": 0.0,
+    "atp_without_ch4": 0.0,
+    "eight_reactions": {},
+    "status": "ok"
+   }
+  }
+ },
+ "drafts": "the nine hydrogenotrophic methanogens of the codiffusion bioreactor communities (synthetic genomes from 16S ASVs, RAST functions split at ' @ ', ' / ', '; '), MSBuilder drafts on main's v7.0 ArchaeaTemplateV6.json (2294299)"
+}

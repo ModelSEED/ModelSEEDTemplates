@@ -5,6 +5,17 @@ All notable changes to ModelSEED Templates will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Eight reactions set from reversible to their physiological (database) directions in the Archaea, GramNeg and GramPos
+  templates of v5.0, v6.0 and v7.0 (Core: rxn00251_c only): P5C dehydrogenase rxn00503_c/rxn00504_c '>', P5C
+  reductase rxn00929_c/rxn00931_c '<', NADH-fumarate reductase rxn00284_c '<', fumarate-dependent dihydroorotate
+  dehydrogenase rxn13251_c '>', O-acetylhomoserine thiol-lyase rxn00453_c '>', PEP carboxylase rxn00251_c '<'. Run the
+  other way each is uphill (+39 to +61 kJ/mol) and let gapfilled methanogen models form ATP from organic compounds
+  without methanogenesis, or skip an ATP-consuming step (glutamate 5-kinase, PEP synthase).
+  `validation/apply_atp_route_directions.py`; `validation/atp_route_directions/`.
+
 ## [6.0.0] - 2025-06-18
 
 ### Added
