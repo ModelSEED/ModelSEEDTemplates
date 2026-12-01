@@ -1,0 +1,205 @@
+{
+ "about": "the same nine members in the codiffusion pipeline (templates with the earlier direction fixes, ATP-safe gapfill, methanogen curation): ATP formed without methanogenesis under the same partner supply, before (current member set) and after these eight directions (rebuilt); 'restrictions' are the gene-less directions the scan still had to close",
+ "before": {
+  "Methanobacterium.1": {
+   "atp_without_ch4": 2.5,
+   "restrictions": [
+    [
+     "rxn00284_c0",
+     "forward"
+    ]
+   ],
+   "growth_with_ch4": [
+    0.269315,
+    96.35357256943361
+   ]
+  },
+  "Methanobacterium.2": {
+   "atp_without_ch4": 2.5,
+   "restrictions": [
+    [
+     "rxn00503_c0",
+     "reverse"
+    ]
+   ],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanobacterium.3": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.260381,
+    96.45626456988796
+   ]
+  },
+  "Methanobacterium.4": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanobacterium.6": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.284804,
+    96.14775484560492
+   ]
+  },
+  "Methanobacterium.16": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanobacteriaceae.1": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanothermobacter.1": {
+   "atp_without_ch4": 271.5741,
+   "restrictions": [
+    [
+     "rxn03030_c0",
+     "forward"
+    ],
+    [
+     "rxn00504_c0",
+     "reverse"
+    ],
+    [
+     "rxn00931_c0",
+     "forward"
+    ],
+    [
+     "rxn00251_c0",
+     "forward"
+    ],
+    [
+     "rxn00379_c0",
+     "forward"
+    ]
+   ],
+   "growth_with_ch4": [
+    0.425815,
+    100.0
+   ]
+  },
+  "Methanoculleus.1": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.451807,
+    100.0
+   ]
+  }
+ },
+ "after": {
+  "Methanobacterium.1": {
+   "atp_without_ch4": 2.5,
+   "restrictions": [
+    [
+     "rxn13734_c0",
+     "reverse"
+    ]
+   ],
+   "growth_with_ch4": [
+    0.438175,
+    100.0
+   ]
+  },
+  "Methanobacterium.2": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanobacterium.3": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.260161,
+    96.45617923025699
+   ]
+  },
+  "Methanobacterium.4": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanobacterium.6": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.555624,
+    100.0
+   ]
+  },
+  "Methanobacterium.16": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanobacteriaceae.1": {
+   "atp_without_ch4": 2.5,
+   "restrictions": [
+    [
+     "rxn00430_c0",
+     "forward"
+    ]
+   ],
+   "growth_with_ch4": [
+    0.0,
+    null
+   ]
+  },
+  "Methanothermobacter.1": {
+   "atp_without_ch4": 259.8077,
+   "restrictions": [
+    [
+     "rxn03030_c0",
+     "forward"
+    ],
+    [
+     "rxn05117_c0",
+     "forward"
+    ],
+    [
+     "rxn00379_c0",
+     "forward"
+    ]
+   ],
+   "growth_with_ch4": [
+    0.424641,
+    100.0
+   ]
+  },
+  "Methanoculleus.1": {
+   "atp_without_ch4": 0.0,
+   "restrictions": [],
+   "growth_with_ch4": [
+    0.456951,
+    100.0
+   ]
+  }
+ }
+}

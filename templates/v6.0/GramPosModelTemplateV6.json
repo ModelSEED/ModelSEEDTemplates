@@ -271836,14 +271836,14 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": ">",
             "base_cost": 5,
-            "direction": "=",
+            "direction": ">",
             "forward_penalty": 0,
             "id": "rxn00453_c",
-            "lower_bound": -1000,
+            "lower_bound": 0,
             "maxforflux": 1000,
-            "maxrevflux": 1000.0,
+            "maxrevflux": 0.0,
             "name": "O-acetyl-L-homoserine:methanethiol 3-amino-3-carboxypropyltransferase",
             "reaction_ref": "kbase/default/reactions/id/rxn00453",
             "reverse_penalty": 0.0644,
@@ -279359,14 +279359,14 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": ">",
             "base_cost": 2,
-            "direction": "=",
+            "direction": ">",
             "forward_penalty": 0,
             "id": "rxn00503_c",
-            "lower_bound": -1000,
+            "lower_bound": 0,
             "maxforflux": 1000,
-            "maxrevflux": 1000.0,
+            "maxrevflux": 0.0,
             "name": "(S)-1-pyrroline-5-carboxylate:NAD+ oxidoreductase",
             "reaction_ref": "kbase/default/reactions/id/rxn00503",
             "reverse_penalty": 0,
@@ -279486,13 +279486,13 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": "<",
             "base_cost": 2,
-            "direction": "=",
+            "direction": "<",
             "forward_penalty": 0,
             "id": "rxn00251_c",
             "lower_bound": -1000,
-            "maxforflux": 1000,
+            "maxforflux": 0.0,
             "maxrevflux": 1000.0,
             "name": "phosphate:oxaloacetate carboxy-lyase (adding phosphate;phosphoenolpyruvate-forming)",
             "reaction_ref": "kbase/default/reactions/id/rxn00251",
@@ -279529,7 +279529,7 @@
                 "~/complexes/id/cpx00786"
             ],
             "type": "conditional",
-            "upper_bound": 1000
+            "upper_bound": 0
         },
         {
             "GapfillDirection": ">",
@@ -329626,13 +329626,13 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": "<",
             "base_cost": 5,
-            "direction": "=",
+            "direction": "<",
             "forward_penalty": 0,
             "id": "rxn00284_c",
             "lower_bound": -1000,
-            "maxforflux": 1000,
+            "maxforflux": 0.0,
             "maxrevflux": 1000.0,
             "name": "succinate:NAD+ oxidoreductase",
             "reaction_ref": "kbase/default/reactions/id/rxn00284",
@@ -329662,7 +329662,7 @@
             "templatecompartment_ref": "~/compartments/id/c",
             "templatecomplex_refs": [],
             "type": "conditional",
-            "upper_bound": 1000
+            "upper_bound": 0
         },
         {
             "GapfillDirection": ">",
@@ -347342,13 +347342,13 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": "<",
             "base_cost": 2,
-            "direction": "=",
+            "direction": "<",
             "forward_penalty": 0,
             "id": "rxn00931_c",
             "lower_bound": -1000,
-            "maxforflux": 1000,
+            "maxforflux": 0.0,
             "maxrevflux": 1000.0,
             "name": "L-Proline:NADP+ 5-oxidoreductase",
             "reaction_ref": "kbase/default/reactions/id/rxn00931",
@@ -347382,7 +347382,7 @@
                 "~/complexes/id/cpx01510"
             ],
             "type": "conditional",
-            "upper_bound": 1000
+            "upper_bound": 0
         },
         {
             "GapfillDirection": "=",
@@ -446291,14 +446291,14 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": ">",
             "base_cost": 6,
-            "direction": "=",
+            "direction": ">",
             "forward_penalty": 0,
             "id": "rxn13251_c",
-            "lower_bound": -1000,
+            "lower_bound": 0,
             "maxforflux": 1000,
-            "maxrevflux": 1000.0,
+            "maxrevflux": 0.0,
             "name": "Fumarate dependent DHORD",
             "reaction_ref": "kbase/default/reactions/id/rxn13251",
             "reverse_penalty": -0.022,
@@ -473220,13 +473220,13 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": "<",
             "base_cost": 2,
-            "direction": "=",
+            "direction": "<",
             "forward_penalty": 0,
             "id": "rxn00929_c",
             "lower_bound": -1000,
-            "maxforflux": 1000,
+            "maxforflux": 0.0,
             "maxrevflux": 1000.0,
             "name": "L-Proline:NAD+ 5-oxidoreductase",
             "reaction_ref": "kbase/default/reactions/id/rxn00929",
@@ -473259,7 +473259,7 @@
                 "~/complexes/id/cpx00217"
             ],
             "type": "conditional",
-            "upper_bound": 1000
+            "upper_bound": 0
         },
         {
             "GapfillDirection": "=",
@@ -479229,14 +479229,14 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "=",
+            "GapfillDirection": ">",
             "base_cost": 4,
-            "direction": "=",
+            "direction": ">",
             "forward_penalty": 0,
             "id": "rxn00504_c",
-            "lower_bound": -1000,
+            "lower_bound": 0,
             "maxforflux": 1000,
-            "maxrevflux": 1000.0,
+            "maxrevflux": 0.0,
             "name": "(S)-1-pyrroline-5-carboxylate:NADP+ oxidoreductase",
             "reaction_ref": "kbase/default/reactions/id/rxn00504",
             "reverse_penalty": 0,
