@@ -5,6 +5,15 @@ All notable changes to ModelSEED Templates will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Fourteen reactions restricted from reversible to forward in the Archaea, GramNeg and GramPos templates of v5.0, v6.0 and
+  v7.0: nine hydrolases (rxn00007, rxn00131, rxn00232, rxn00362, rxn00697, rxn00797, rxn00940, rxn01375, rxn02154), four
+  redox reactions (rxn00749, rxn08166, rxn13647, rxn13648) and the glucose-6-phosphate:phosphate antiporter (rxn05563).
+  Run backwards, 13 of them closed ATP-generating loops in gapfilled models; rxn00131 is the same chemistry as rxn00362.
+  `validation/apply_gapfill_loop_directions.py`; `validation/gapfill_loop_directions/`.
+
 ## [6.0.0] - 2025-06-18
 
 ### Added
