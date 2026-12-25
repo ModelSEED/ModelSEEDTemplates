@@ -1,0 +1,15 @@
+reaction	name	template_equation	ModelSEEDDatabase_v2.2.0_direction	BiGG_models_forward_only_of_all_with_it	models_whose_ATP_loop_runs_it_backwards_of_1840
+rxn00362	CMP nucleosidase	H2O + CMP -> ribose-5-phosphate + Cytosine	>	CMPN 69/69	1017
+rxn02154	deamido-NAD+ pyrophosphatase	H2O + Deamido-NAD -> AMP + 2 H+ + Nicotinate ribonucleotide	>	DNADDP 5/7	258
+rxn05563	glucose-6-phosphate:phosphate antiport	2 phosphate + D-glucose-6-phosphate[e] -> 2 phosphate[e] + D-glucose-6-phosphate	=	G6Pt6_2 3/3, G6Pt6_2pp 68/68	92
+rxn00749	acetaldehyde:PQQ oxidoreductase	H2O + Acetaldehyde + Pyrroloquinoline-quinone -> Acetate + H+ + PQQH2	>	none found	73
+rxn13647	nitrite reductase (ubiquinol)	2 H+ + Nitrite + 3 Ubiquinol-8 -> 2 H2O + NH4+ + 3 Ubiquinone-8	=	NTRIR3pp 65/65	39
+rxn00697	ADP-glucose pyrophosphatase	H2O + ADPglucose -> AMP + 2 H+ + Glucose-1-phosphate	>	ADPGLC 5/5	24
+rxn08166	L-aspartate oxidase (ubiquinone)	L-Aspartate + Ubiquinone-8 -> H+ + Iminoaspartate + Ubiquinol-8	>	ASPO3 62/62	21
+rxn00797	uridine nucleosidase	H2O + Uridine -> Uracil + D-Ribose	>	URIH 69/69	20
+rxn00007	trehalase	H2O + TRHL -> 2 D-Glucose	>	TREH 74/74, TREHpp 62/62, TREHe 5/5	20
+rxn13648	nitrite reductase (menaquinol)	2 H+ + Nitrite + 3 Menaquinol 8 -> 2 H2O + NH4+ + 3 Menaquinone 8	>	NTRIR4pp 66/66	19
+rxn00940	NMN nucleosidase	H2O + Nicotinamide ribonucleotide -> H+ + ribose-5-phosphate + Nicotinamide	>	NMNN 69/69	14
+rxn01375	ADP-ribose pyrophosphatase	H2O + ADPribose -> AMP + 2 H+ + Ribose 1-phosphate	>	none found	11
+rxn00232	acetyl-adenylate hydrolase	H2O + Acetyl adenylate -> AMP + Acetate + 2 H+	>	none found	10
+rxn00131	AMP nucleosidase	H2O + AMP -> ribose-5-phosphate + Adenine	>	AMPN 74/74	0
