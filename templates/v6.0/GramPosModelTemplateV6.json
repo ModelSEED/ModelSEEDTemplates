@@ -106435,6 +106435,20 @@
             "name": "tcpx01433",
             "reference": "ModelSEED 2.0",
             "source": "ModelSEED"
+        },
+        {
+            "complexroles": [
+                {
+                    "optional_role": 0,
+                    "templaterole_ref": "~/roles/id/tftr01206",
+                    "triggering": 1
+                }
+            ],
+            "confidence": 0,
+            "id": "tcpx01434",
+            "name": "tcpx01434",
+            "reference": "ModelSEED 2.0",
+            "source": "ModelSEED"
         }
     ],
     "compounds": [
@@ -520496,7 +520510,8 @@
             ],
             "templatecompartment_ref": "~/compartments/id/c",
             "templatecomplex_refs": [
-                "~/complexes/id/tcpx01432"
+                "~/complexes/id/tcpx01432",
+                "~/complexes/id/tcpx01434"
             ],
             "type": "conditional",
             "upper_bound": 1000
@@ -718551,6 +718566,13 @@
             "features": [],
             "id": "tftr01203",
             "name": "sodium-translocating pyrophosphatase",
+            "source": "ModelSEED"
+        },
+        {
+            "aliases": [],
+            "features": [],
+            "id": "tftr01206",
+            "name": "K(+)-stimulated pyrophosphate-energized sodium pump",
             "source": "ModelSEED"
         }
     ],

@@ -8,11 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- The role tftr01203 'sodium-translocating pyrophosphatase' (the RAST function of the membrane Na+-translocating
-  pyrophosphatase, Na+-PPase, EC 7.2.3.1) and its reaction rxn54366_c (H2O + PPi + Na+[c] -> 2 Pi + H+ + Na+[e]), with one
-  new single-role complex tcpx01432, in the Archaea, GramNeg and GramPos templates of v5.0, v6.0 and v7.0. No template carried
-  the role, so a genome whose only pyrophosphatase is the Na+ pump got no PPi hydrolysis. Direction '>' (hydrolysis; the
-  database lists '='), type 'conditional', base cost and penalties as rxn00001_c.
+- Two roles for the membrane Na+-translocating pyrophosphatase (Na+-PPase, EC 7.2.3.1), tftr01203 'sodium-translocating
+  pyrophosphatase' (the NCBI name) and tftr01206 'K(+)-stimulated pyrophosphate-energized sodium pump' (the BV-BRC name), and
+  their reaction rxn54366_c (H2O + PPi + Na+[c] -> 2 Pi + H+ + Na+[e]), with one new single-role complex each (tcpx01432,
+  tcpx01434), in the Archaea, GramNeg and GramPos templates of v5.0, v6.0 and v7.0. No template carried either role, so a genome
+  whose only pyrophosphatase is the Na+ pump got no PPi hydrolysis. Direction '>' (hydrolysis; the database lists '='), type
+  'conditional', base cost and penalties as rxn00001_c. Limitation: NCBI gives its name to H+-pumping membrane pyrophosphatases
+  too, so a genome annotated with NCBI's names can get the Na+ pump for an enzyme that pumps H+.
 - A complex tcpx01433 for the orphan role ftr33579 'inorganic diphosphatase (EC 3.6.1.1)' on rxn00001_c (soluble
   pyrophosphatase), in the same nine files. Both changes are applied by `validation/apply_sodium_pyrophosphatase.py`, which
   keeps each file's serialization. The Core templates are not touched.
