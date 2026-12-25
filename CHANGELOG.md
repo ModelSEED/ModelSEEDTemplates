@@ -13,6 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   redox reactions (rxn00749, rxn08166, rxn13647, rxn13648) and the glucose-6-phosphate:phosphate antiporter (rxn05563).
   Run backwards, 13 of them closed ATP-generating loops in gapfilled models; rxn00131 is the same chemistry as rxn00362.
   `validation/apply_gapfill_loop_directions.py`; `validation/gapfill_loop_directions/`.
+- Twelve more reactions restricted from reversible to forward in the same templates: the fructose-6-phosphate, glucose-1-phosphate and
+  mannose-6-phosphate:phosphate antiporters (rxn05554, rxn05562, rxn08879), L-aspartate oxidase with other electron acceptors
+  (rxn05227, rxn08167, rxn08168, rxn13760, rxn13761), and the oxidation of D-lactate, L-lactate, thiosulfate and tetrathionate with
+  cytochrome c (rxn00146, rxn00145, rxn48583, rxn48586). Run backwards, each can close an ATP-generating loop, and gapfilled models
+  used the last four as free electron sinks. `validation/gapfill_loop_directions/FOLLOW_UP.md`.
 
 ## [6.0.0] - 2025-06-18
 

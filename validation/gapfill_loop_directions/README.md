@@ -1,6 +1,9 @@
 # Fourteen reactions restricted to forward: validation
 
-`../apply_gapfill_loop_directions.py` makes 14 reversible reactions forward-only in the Archaea, GramNeg and GramPos templates of
+**Follow-up:** twelve more reactions, among them the eight relatives named at the end of this file, are now forward-only too. See
+[FOLLOW_UP.md](FOLLOW_UP.md). This file describes the first fourteen and the state before the follow-up.
+
+`../apply_gapfill_loop_directions.py` makes these 14 reversible reactions (and the twelve of the follow-up) forward-only in the Archaea, GramNeg and GramPos templates of
 v5.0, v6.0 and v7.0. The Core templates contain none of them. Bare numbers such as #11 are pull requests in this repository.
 
 ## Where the problem showed

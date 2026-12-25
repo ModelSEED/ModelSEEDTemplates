@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Restrict 14 template reactions to their forward direction in the Archaea, GramNeg and GramPos
+"""Restrict 26 template reactions to their forward direction in the Archaea, GramNeg and GramPos
 templates of v5.0, v6.0 and v7.0. The Core templates hold none of them and are not rewritten.
 
 Each was reversible and can close an ATP-generating loop when it runs backwards
@@ -16,8 +16,21 @@ Each was reversible and can close an ATP-generating loop when it runs backwards
                rxn13648 nitrite reductase (menaquinol)
   transport    rxn05563 glucose-6-phosphate:phosphate antiport
 
+Twelve more: eight relatives of rxn05563 and rxn08166 that can close the same loops, and four reactions that
+take electrons from cytochrome c when they run backwards (validation/gapfill_loop_directions/FOLLOW_UP.md):
+
+  transport    rxn05554 fructose-6-phosphate:phosphate antiport
+               rxn05562 glucose-1-phosphate:phosphate antiport
+               rxn08879 mannose-6-phosphate:phosphate antiport
+  redox        rxn08167, rxn13760, rxn13761 L-aspartate oxidase (menaquinone-8, menaquinone-7,
+               methylmenaquinone-7)
+               rxn08168 L-aspartate oxidase (fumarate)   rxn05227 L-aspartate oxidase (FAD)
+  cytochrome c rxn00146 D-lactate dehydrogenase        rxn00145 L-lactate dehydrogenase
+               rxn48583 thiosulfate oxidation to sulfate
+               rxn48586 tetrathionate oxidation to sulfate
+
 Edited fields: direction and GapfillDirection '>', lower_bound 0, maxrevflux 0.0. Penalties,
-costs, upper bounds and forward fluxes stay as they are.
+costs, upper bounds, forward fluxes and stoichiometry stay as they are.
 
 Each file keeps the serialization it already has, so the diff touches only the edited reactions:
 json.dumps() on one line, or json.dumps(indent=4); no trailing newline. The script first checks
@@ -50,6 +63,19 @@ REACTIONS = {
     "rxn08166": ("cpd00041_c", "cpd03470_c"),    # aspartate -> iminoaspartate
     "rxn13647": ("cpd00075_c", "cpd00013_c"),    # nitrite -> ammonium
     "rxn13648": ("cpd00075_c", "cpd00013_c"),    # nitrite -> ammonium
+    # relatives of the reactions above, and four cytochrome c reactions
+    "rxn05554": ("cpd00072_e", "cpd00072_c"),    # fructose-6-phosphate, outside -> inside
+    "rxn05562": ("cpd00089_e", "cpd00089_c"),    # glucose-1-phosphate, outside -> inside
+    "rxn08879": ("cpd00235_e", "cpd00235_c"),    # mannose-6-phosphate, outside -> inside
+    "rxn08167": ("cpd00041_c", "cpd03470_c"),    # aspartate -> iminoaspartate
+    "rxn13760": ("cpd00041_c", "cpd03470_c"),    # aspartate -> iminoaspartate
+    "rxn13761": ("cpd00041_c", "cpd03470_c"),    # aspartate -> iminoaspartate
+    "rxn08168": ("cpd00041_c", "cpd03470_c"),    # aspartate -> iminoaspartate
+    "rxn05227": ("cpd00041_c", "cpd03470_c"),    # aspartate -> iminoaspartate
+    "rxn00146": ("cpd00221_c", "cpd00020_c"),    # D-lactate -> pyruvate
+    "rxn00145": ("cpd00159_c", "cpd00020_c"),    # L-lactate -> pyruvate
+    "rxn48583": ("cpd00268_c", "cpd00048_c"),    # thiosulfate -> sulfate
+    "rxn48586": ("cpd01414_c", "cpd00048_c"),    # tetrathionate -> sulfate
 }
 FILES = ("v5.0/ArchaeaModelTemplateV5.json", "v5.0/GramNegModelTemplateV5.json",
          "v5.0/GramPosModelTemplateV5.json",
