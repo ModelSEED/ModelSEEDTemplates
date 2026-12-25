@@ -462915,57 +462915,6 @@
             "upper_bound": 1000
         },
         {
-            "GapfillDirection": "<",
-            "base_cost": 6,
-            "direction": "<",
-            "forward_penalty": 10.68597,
-            "id": "rxn13150_c",
-            "lower_bound": -1000,
-            "maxforflux": 0,
-            "maxrevflux": 1000.0,
-            "name": "5-formyltetrahydrofolate cyclo-ligase",
-            "reaction_ref": "kbase/default/reactions/id/rxn13150",
-            "reverse_penalty": 0,
-            "templateReactionReagents": [
-                {
-                    "coefficient": -2,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00001_c"
-                },
-                {
-                    "coefficient": -1,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00002_c"
-                },
-                {
-                    "coefficient": -1,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00201_c"
-                },
-                {
-                    "coefficient": 1,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00007_c"
-                },
-                {
-                    "coefficient": 1,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00008_c"
-                },
-                {
-                    "coefficient": 1,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00009_c"
-                },
-                {
-                    "coefficient": 1,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00067_c"
-                },
-                {
-                    "coefficient": 1,
-                    "templatecompcompound_ref": "~/compcompounds/id/cpd00345_c"
-                }
-            ],
-            "templatecompartment_ref": "~/compartments/id/c",
-            "templatecomplex_refs": [],
-            "type": "gapfilling",
-            "upper_bound": 0
-        },
-        {
             "GapfillDirection": "=",
             "base_cost": 6,
             "direction": "=",
