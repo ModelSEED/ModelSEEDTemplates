@@ -1,0 +1,7 @@
+reaction	enzyme	forward	ModelSEEDDatabase_v2.2.0_direction	BiGG_models_forward_only_of_all_with_it	eQuilibrator_forward_kJ_per_mol_ModelSEEDDatabase_326bd9dd	models_with_it_of_9995	of_those_gene_backed	models_running_it_backwards_on_glucose	of_those_gene_backed	models_running_it_backwards_on_complete_medium
+rxn00606	trehalose-6-phosphate hydrolase	H2O + Trehalose 6-phosphate -> D-Glucose + D-glucose-6-phosphate	?	TRE6PH 75/75	-9.0	2792	1128	1966	304	1654
+rxn09487	1-pyrroline-5-carboxylate dehydrogenase (NADP), written with glutamate 5-semialdehyde	H2O + NADP + L-Glutamate5-semialdehyde -> NADPH + L-Glutamate + 2 H+	>	PYR5CDm 6/6; P5CD 80/80 and P5CDm 12/12 (NAD)	-50.7	737	0	735	0	733
+rxn06798	sulfatide sulfatase	H2O + Sulfatide -> Sulfate + H+ + Cerebroside	?	ARSA 3/3, ARSA_cho 2/2	no value	0	0	0	0	0
+rxn02798	estrone sulfatase	H2O + Estrone 3-sulfate -> Sulfate + H+ + Estrone	?	STS2 5/5, STS2r 3/3	no usable value	2381	2381	0	0	0
+rxn02444	dehydroepiandrosterone sulfatase	H2O + Dehydroepiandrosterone sulfate -> Sulfate + H+ + DHA	>	STS1 4/4, STS1r 3/3	no usable value	0	0	0	0	0
+rxn00925	aryl sulfatase	H2O + Arylsulfate -> Sulfate + H+ + Phenol	?	none found	no usable value	0	0	0	0	0

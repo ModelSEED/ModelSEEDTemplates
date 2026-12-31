@@ -5,6 +5,14 @@ All notable changes to ModelSEED Templates will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Six reactions restricted from reversible to forward in the Archaea, GramNeg and GramPos templates of v5.0, v6.0 and v7.0:
+  trehalose-6-phosphate hydrolase (rxn00606), 1-pyrroline-5-carboxylate dehydrogenase with NADP (rxn09487) and four sulfatases
+  (rxn00925, rxn02444, rxn02798, rxn06798). Run backwards, each let gapfilled models skip a step that costs a cell ATP.
+  `validation/apply_shortcut_directions.py`; `validation/shortcut_directions/`.
+
 ## [6.0.0] - 2025-06-18
 
 ### Added
